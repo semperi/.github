@@ -41,6 +41,16 @@ The full ten-employee team is what we are building. Today **Grace** (review repl
 (the daily brief), and **Ink** (content) run on real restaurant data. We do not claim work they
 have not done.
 
+## Open source
+
+**[restaurant-marketing-skills](https://github.com/semperi/restaurant-marketing-skills)** — agent
+skills for restaurant marketing: review replies in the owner's voice, the patterns hiding in a pile
+of reviews, and menu copy built from real ingredients. MIT. No account, no paid API, nothing to sign
+up for.
+
+It is the judgment our own team runs on, in the open. The part that isn't open is the part that
+publishes it safely.
+
 ## By cuisine
 
 [Pizza](https://www.semperi.com/for-pizza) ·
